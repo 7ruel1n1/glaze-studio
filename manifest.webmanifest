@@ -1,0 +1,16 @@
+{
+  "name": "釉藥工坊 · Glaze Studio",
+  "short_name": "釉藥工坊",
+  "description": "釉藥配方設計、賽格釉式換算、Stull 圖與六評分 AI 預測",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f1ea",
+  "theme_color": "#5d3fd3",
+  "lang": "zh-Hant",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./icons/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
