@@ -1,7 +1,15 @@
 /* Glaze Studio offline shell. Runtime-caches same-origin GET requests and
    pre-caches the hashed Vite assets referenced by index.html. */
-const CACHE = 'glaze-studio-v3';
-const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon.svg'];
+const CACHE = 'glaze-studio-v4';
+const CORE = [
+  './',
+  './index.html',
+  './manifest.webmanifest',
+  './icons/icon.svg',
+  './icons/icon-180.png',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+];
 
 async function precache() {
   const cache = await caches.open(CACHE);
